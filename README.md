@@ -4,7 +4,7 @@ A premium, full-stack MERN (MongoDB, Express, React, Node) application that stre
 
 ---
 
-## 🚀 Key Features & How They Were Achieved
+##  Key Features & How They Were Achieved
 
 ### 1. Company Discovery Cockpit (Ocean.io Integration)
 * **What it does:** Allows users to search for target accounts by filtering by Industry, Location, and Employee count.
@@ -57,7 +57,7 @@ A premium, full-stack MERN (MongoDB, Express, React, Node) application that stre
 
 ---
 
-## 🛠️ Production Readiness Review
+##  Production Readiness Review
 
 ### Is this application ready for production?
 **Yes, it is production-supportable and built on production-grade foundations, but requires a few security/configuration adjustments before launch.**
@@ -76,7 +76,7 @@ A premium, full-stack MERN (MongoDB, Express, React, Node) application that stre
 
 ---
 
-## 🏃 Setup and Run Instructions
+##  Setup and Run Instructions
 
 ### 1. Start the Backend API Server
 ```bash
